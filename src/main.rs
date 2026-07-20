@@ -1,3 +1,7 @@
+mod draw;
+mod fill;
+mod geometry;
+
 use image::{Rgb, RgbImage};
 
 const WIDTH: u32 = 800;
